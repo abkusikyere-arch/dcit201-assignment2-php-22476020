@@ -22,3 +22,6 @@ Q4
 export() is final because the export process must always follow the same order: header, rowns, then footer, and subclasses should not change that. formatHeader() and formatRow() are abstract because each format formats them differently, so every subclass must provide its own version. 
 
 The interface Exportable is the contract: it states which methods an exporter must have. the abstract class ReporterExporter provides the shared code and properties, such as the title, datee, footer, and the fixed export() process
+
+AI USE:
+I used AI to help explain some errors i encountered in my code
